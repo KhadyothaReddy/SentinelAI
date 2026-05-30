@@ -1,0 +1,201 @@
+merchant_id,merchant_name,merchant_category_code,merchant_category,merchant_city,merchant_state,merchant_country,is_online_merchant,fraud_rate_12m,is_high_risk_merchant
+MER0000001,Clothing Store 1,5691,CLOTHING,Albuquerque,NM,US,False,0.0113,False
+MER0000002,Gas Station Store 2,5541,GAS_STATION,Oklahoma City,TX,US,False,0.0092,False
+MER0000003,Jewelry Store 3,5944,JEWELRY,Houston,TX,US,False,0.0386,True
+MER0000004,Atm Cash Store 4,6011,ATM_CASH,Albuquerque,TX,US,False,0.0407,True
+MER0000005,Travel Store 5,4722,TRAVEL,Austin,TX,US,False,0.0191,False
+MER0000006,Pharmacy Store 6,5912,PHARMACY,Oklahoma City,TX,US,False,0.0036,False
+MER0000007,Atm Cash Store 7,6011,ATM_CASH,Albuquerque,TX,US,False,0.0424,True
+MER0000008,Travel Store 8,4722,TRAVEL,Albuquerque,TX,US,False,0.0243,False
+MER0000009,Clothing Store 9,5691,CLOTHING,Albuquerque,TX,US,False,0.0173,False
+MER0000010,Electronics Store 10,5734,ELECTRONICS,Austin,OK,US,False,0.02,True
+MER0000011,Entertainment Store 11,7999,ENTERTAINMENT,Albuquerque,TX,US,False,0.0165,False
+MER0000012,Entertainment Store 12,7999,ENTERTAINMENT,Oklahoma City,OK,US,False,0.0078,False
+MER0000013,Online Retail Store 13,5999,ONLINE_RETAIL,Houston,TX,US,True,0.0189,False
+MER0000014,Clothing Store 14,5691,CLOTHING,Dallas,TX,US,False,0.0059,False
+MER0000015,Online Retail Store 15,5999,ONLINE_RETAIL,Albuquerque,OK,CA,True,0.0241,False
+MER0000016,Jewelry Store 16,5944,JEWELRY,Oklahoma City,TX,US,False,0.0353,True
+MER0000017,Gas Station Store 17,5541,GAS_STATION,Austin,TX,US,False,0.0047,False
+MER0000018,Electronics Store 18,5734,ELECTRONICS,Dallas,TX,CA,False,0.0258,True
+MER0000019,Jewelry Store 19,5944,JEWELRY,Austin,TX,US,False,0.0318,True
+MER0000020,Wire Transfer Store 20,4829,WIRE_TRANSFER,Dallas,TX,US,True,0.0455,True
+MER0000021,Atm Cash Store 21,6011,ATM_CASH,Dallas,TX,US,False,0.0318,True
+MER0000022,Wire Transfer Store 22,4829,WIRE_TRANSFER,Albuquerque,TX,US,True,0.0463,True
+MER0000023,Pharmacy Store 23,5912,PHARMACY,Albuquerque,TX,US,False,0.0103,False
+MER0000024,Atm Cash Store 24,6011,ATM_CASH,Albuquerque,TX,US,False,0.0311,True
+MER0000025,Travel Store 25,4722,TRAVEL,Albuquerque,NM,US,False,0.0112,False
+MER0000026,Restaurant Store 26,5812,RESTAURANT,Houston,TX,US,False,0.0053,False
+MER0000027,Gas Station Store 27,5541,GAS_STATION,Albuquerque,TX,US,False,0.0171,False
+MER0000028,Atm Cash Store 28,6011,ATM_CASH,Dallas,TX,US,False,0.04,True
+MER0000029,Entertainment Store 29,7999,ENTERTAINMENT,Austin,TX,US,False,0.0172,False
+MER0000030,Grocery Store 30,5411,GROCERY,Austin,OK,US,False,0.0034,False
+MER0000031,Travel Store 31,4722,TRAVEL,Albuquerque,TX,US,False,0.0189,False
+MER0000032,Atm Cash Store 32,6011,ATM_CASH,Albuquerque,NM,US,False,0.0302,True
+MER0000033,Jewelry Store 33,5944,JEWELRY,Houston,NM,US,False,0.0345,True
+MER0000034,Pharmacy Store 34,5912,PHARMACY,Dallas,TX,US,False,0.0127,False
+MER0000035,Pharmacy Store 35,5912,PHARMACY,Austin,TX,US,False,0.0082,False
+MER0000036,Travel Store 36,4722,TRAVEL,Houston,TX,US,False,0.0231,False
+MER0000037,Entertainment Store 37,7999,ENTERTAINMENT,Austin,TX,US,False,0.0179,False
+MER0000038,Gas Station Store 38,5541,GAS_STATION,Albuquerque,TX,US,False,0.0048,False
+MER0000039,Entertainment Store 39,7999,ENTERTAINMENT,Austin,OK,US,False,0.0205,False
+MER0000040,Pharmacy Store 40,5912,PHARMACY,Austin,TX,US,False,-0.0,False
+MER0000041,Online Retail Store 41,5999,ONLINE_RETAIL,Oklahoma City,TX,US,True,0.023,False
+MER0000042,Wire Transfer Store 42,4829,WIRE_TRANSFER,Oklahoma City,NM,CA,True,0.0421,True
+MER0000043,Entertainment Store 43,7999,ENTERTAINMENT,Houston,OK,US,False,0.0072,False
+MER0000044,Clothing Store 44,5691,CLOTHING,Houston,OK,US,False,0.0113,False
+MER0000045,Clothing Store 45,5691,CLOTHING,Austin,OK,US,False,0.0094,False
+MER0000046,Jewelry Store 46,5944,JEWELRY,Houston,TX,MX,False,0.0323,True
+MER0000047,Pharmacy Store 47,5912,PHARMACY,Houston,TX,US,False,0.0077,False
+MER0000048,Wire Transfer Store 48,4829,WIRE_TRANSFER,Albuquerque,TX,US,True,0.0407,True
+MER0000049,Jewelry Store 49,5944,JEWELRY,Albuquerque,TX,US,False,0.0268,True
+MER0000050,Electronics Store 50,5734,ELECTRONICS,Albuquerque,NM,US,False,0.0284,True
+MER0000051,Jewelry Store 51,5944,JEWELRY,Austin,TX,US,False,0.0301,True
+MER0000052,Online Retail Store 52,5999,ONLINE_RETAIL,Oklahoma City,OK,US,True,0.0259,False
+MER0000053,Atm Cash Store 53,6011,ATM_CASH,Austin,TX,US,False,0.0398,True
+MER0000054,Electronics Store 54,5734,ELECTRONICS,Houston,TX,US,False,0.0327,True
+MER0000055,Clothing Store 55,5691,CLOTHING,Albuquerque,TX,CA,False,0.0154,False
+MER0000056,Clothing Store 56,5691,CLOTHING,Albuquerque,TX,CA,False,0.0114,False
+MER0000057,Gas Station Store 57,5541,GAS_STATION,Houston,TX,US,False,0.0131,False
+MER0000058,Electronics Store 58,5734,ELECTRONICS,Oklahoma City,TX,US,False,0.0241,True
+MER0000059,Clothing Store 59,5691,CLOTHING,Oklahoma City,TX,US,False,0.0096,False
+MER0000060,Travel Store 60,4722,TRAVEL,Oklahoma City,OK,US,False,0.0218,False
+MER0000061,Jewelry Store 61,5944,JEWELRY,Houston,TX,US,False,0.0317,True
+MER0000062,Travel Store 62,4722,TRAVEL,Dallas,TX,US,False,0.022,False
+MER0000063,Gas Station Store 63,5541,GAS_STATION,Houston,TX,US,False,0.0153,False
+MER0000064,Jewelry Store 64,5944,JEWELRY,Oklahoma City,NM,US,False,0.0379,True
+MER0000065,Wire Transfer Store 65,4829,WIRE_TRANSFER,Austin,OK,US,True,0.0537,True
+MER0000066,Travel Store 66,4722,TRAVEL,Oklahoma City,TX,CA,False,0.0165,False
+MER0000067,Wire Transfer Store 67,4829,WIRE_TRANSFER,Oklahoma City,TX,US,True,0.0448,True
+MER0000068,Clothing Store 68,5691,CLOTHING,Albuquerque,NM,US,False,0.0137,False
+MER0000069,Pharmacy Store 69,5912,PHARMACY,Dallas,NM,US,False,0.0046,False
+MER0000070,Atm Cash Store 70,6011,ATM_CASH,Oklahoma City,TX,US,False,0.039,True
+MER0000071,Pharmacy Store 71,5912,PHARMACY,Albuquerque,OK,US,False,0.0096,False
+MER0000072,Pharmacy Store 72,5912,PHARMACY,Oklahoma City,NM,US,False,0.0093,False
+MER0000073,Gas Station Store 73,5541,GAS_STATION,Austin,OK,US,False,0.0086,False
+MER0000074,Restaurant Store 74,5812,RESTAURANT,Austin,OK,US,False,0.0025,False
+MER0000075,Travel Store 75,4722,TRAVEL,Austin,NM,US,False,0.0165,False
+MER0000076,Wire Transfer Store 76,4829,WIRE_TRANSFER,Albuquerque,TX,US,True,0.0421,True
+MER0000077,Entertainment Store 77,7999,ENTERTAINMENT,Oklahoma City,TX,US,False,0.0204,False
+MER0000078,Electronics Store 78,5734,ELECTRONICS,Houston,NM,US,False,0.0252,True
+MER0000079,Jewelry Store 79,5944,JEWELRY,Oklahoma City,OK,US,False,0.0273,True
+MER0000080,Atm Cash Store 80,6011,ATM_CASH,Dallas,TX,US,False,0.0304,True
+MER0000081,Clothing Store 81,5691,CLOTHING,Houston,OK,US,False,0.0147,False
+MER0000082,Restaurant Store 82,5812,RESTAURANT,Austin,TX,US,False,0.0096,False
+MER0000083,Electronics Store 83,5734,ELECTRONICS,Dallas,OK,US,False,0.0251,True
+MER0000084,Electronics Store 84,5734,ELECTRONICS,Albuquerque,OK,US,False,0.0211,True
+MER0000085,Clothing Store 85,5691,CLOTHING,Houston,OK,US,False,0.0111,False
+MER0000086,Travel Store 86,4722,TRAVEL,Dallas,TX,US,False,0.0147,False
+MER0000087,Clothing Store 87,5691,CLOTHING,Houston,TX,US,False,0.0152,False
+MER0000088,Jewelry Store 88,5944,JEWELRY,Dallas,OK,US,False,0.0341,True
+MER0000089,Restaurant Store 89,5812,RESTAURANT,Oklahoma City,TX,US,False,0.0055,False
+MER0000090,Electronics Store 90,5734,ELECTRONICS,Houston,TX,US,False,0.0233,True
+MER0000091,Clothing Store 91,5691,CLOTHING,Austin,TX,US,False,0.0198,False
+MER0000092,Atm Cash Store 92,6011,ATM_CASH,Oklahoma City,NM,US,False,0.0368,True
+MER0000093,Clothing Store 93,5691,CLOTHING,Oklahoma City,TX,US,False,0.0153,False
+MER0000094,Clothing Store 94,5691,CLOTHING,Oklahoma City,OK,US,False,0.0071,False
+MER0000095,Atm Cash Store 95,6011,ATM_CASH,Dallas,NM,CA,False,0.0373,True
+MER0000096,Grocery Store 96,5411,GROCERY,Houston,NM,US,False,-0.0016,False
+MER0000097,Clothing Store 97,5691,CLOTHING,Albuquerque,TX,US,False,0.0126,False
+MER0000098,Jewelry Store 98,5944,JEWELRY,Houston,TX,US,False,0.0395,True
+MER0000099,Grocery Store 99,5411,GROCERY,Houston,TX,MX,False,0.0038,False
+MER0000100,Clothing Store 100,5691,CLOTHING,Austin,TX,US,False,0.0056,False
+MER0000101,Grocery Store 101,5411,GROCERY,Dallas,OK,US,False,-0.0015,False
+MER0000102,Jewelry Store 102,5944,JEWELRY,Austin,NM,CA,False,0.0308,True
+MER0000103,Clothing Store 103,5691,CLOTHING,Albuquerque,TX,US,False,0.0074,False
+MER0000104,Wire Transfer Store 104,4829,WIRE_TRANSFER,Albuquerque,TX,US,True,0.0404,True
+MER0000105,Electronics Store 105,5734,ELECTRONICS,Austin,TX,US,False,0.0313,True
+MER0000106,Travel Store 106,4722,TRAVEL,Dallas,OK,US,False,0.0169,False
+MER0000107,Electronics Store 107,5734,ELECTRONICS,Austin,OK,US,False,0.0243,True
+MER0000108,Electronics Store 108,5734,ELECTRONICS,Austin,TX,US,False,0.0335,True
+MER0000109,Travel Store 109,4722,TRAVEL,Albuquerque,TX,US,False,0.0117,False
+MER0000110,Clothing Store 110,5691,CLOTHING,Dallas,TX,MX,False,0.0193,False
+MER0000111,Wire Transfer Store 111,4829,WIRE_TRANSFER,Albuquerque,TX,US,True,0.0447,True
+MER0000112,Wire Transfer Store 112,4829,WIRE_TRANSFER,Albuquerque,TX,US,True,0.0533,True
+MER0000113,Clothing Store 113,5691,CLOTHING,Austin,TX,US,False,0.014,False
+MER0000114,Clothing Store 114,5691,CLOTHING,Albuquerque,TX,US,False,0.0174,False
+MER0000115,Clothing Store 115,5691,CLOTHING,Albuquerque,OK,US,False,0.0198,False
+MER0000116,Wire Transfer Store 116,4829,WIRE_TRANSFER,Oklahoma City,OK,US,True,0.0443,True
+MER0000117,Clothing Store 117,5691,CLOTHING,Houston,TX,US,False,0.0194,False
+MER0000118,Grocery Store 118,5411,GROCERY,Dallas,TX,US,False,0.0038,False
+MER0000119,Entertainment Store 119,7999,ENTERTAINMENT,Dallas,TX,CA,False,0.0128,False
+MER0000120,Travel Store 120,4722,TRAVEL,Oklahoma City,TX,US,False,0.0151,False
+MER0000121,Online Retail Store 121,5999,ONLINE_RETAIL,Albuquerque,TX,US,True,0.0231,False
+MER0000122,Entertainment Store 122,7999,ENTERTAINMENT,Houston,TX,US,False,0.0093,False
+MER0000123,Electronics Store 123,5734,ELECTRONICS,Austin,TX,US,False,0.0283,True
+MER0000124,Pharmacy Store 124,5912,PHARMACY,Austin,TX,US,False,0.0071,False
+MER0000125,Entertainment Store 125,7999,ENTERTAINMENT,Austin,TX,US,False,0.0184,False
+MER0000126,Wire Transfer Store 126,4829,WIRE_TRANSFER,Albuquerque,NM,US,True,0.0525,True
+MER0000127,Jewelry Store 127,5944,JEWELRY,Houston,TX,US,False,0.0316,True
+MER0000128,Entertainment Store 128,7999,ENTERTAINMENT,Oklahoma City,OK,US,False,0.0115,False
+MER0000129,Entertainment Store 129,7999,ENTERTAINMENT,Houston,OK,US,False,0.0109,False
+MER0000130,Entertainment Store 130,7999,ENTERTAINMENT,Oklahoma City,NM,US,False,0.0099,False
+MER0000131,Atm Cash Store 131,6011,ATM_CASH,Oklahoma City,TX,US,False,0.0309,True
+MER0000132,Restaurant Store 132,5812,RESTAURANT,Albuquerque,TX,US,False,0.0051,False
+MER0000133,Pharmacy Store 133,5912,PHARMACY,Dallas,TX,MX,False,0.0031,False
+MER0000134,Entertainment Store 134,7999,ENTERTAINMENT,Austin,TX,US,False,0.0215,False
+MER0000135,Jewelry Store 135,5944,JEWELRY,Austin,TX,US,False,0.0334,True
+MER0000136,Travel Store 136,4722,TRAVEL,Albuquerque,TX,MX,False,0.0152,False
+MER0000137,Clothing Store 137,5691,CLOTHING,Oklahoma City,TX,CA,False,0.0137,False
+MER0000138,Electronics Store 138,5734,ELECTRONICS,Austin,TX,US,False,0.0221,True
+MER0000139,Restaurant Store 139,5812,RESTAURANT,Oklahoma City,TX,US,False,0.0067,False
+MER0000140,Gas Station Store 140,5541,GAS_STATION,Austin,OK,US,False,0.0124,False
+MER0000141,Gas Station Store 141,5541,GAS_STATION,Albuquerque,TX,US,False,0.0103,False
+MER0000142,Electronics Store 142,5734,ELECTRONICS,Austin,TX,US,False,0.026,True
+MER0000143,Electronics Store 143,5734,ELECTRONICS,Oklahoma City,NM,US,False,0.0349,True
+MER0000144,Atm Cash Store 144,6011,ATM_CASH,Albuquerque,TX,US,False,0.0432,True
+MER0000145,Online Retail Store 145,5999,ONLINE_RETAIL,Oklahoma City,NM,US,True,0.0244,False
+MER0000146,Online Retail Store 146,5999,ONLINE_RETAIL,Houston,TX,US,True,0.0235,False
+MER0000147,Entertainment Store 147,7999,ENTERTAINMENT,Houston,TX,US,False,0.0163,False
+MER0000148,Atm Cash Store 148,6011,ATM_CASH,Oklahoma City,NM,US,False,0.033,True
+MER0000149,Grocery Store 149,5411,GROCERY,Austin,TX,CA,False,0.0039,False
+MER0000150,Electronics Store 150,5734,ELECTRONICS,Austin,OK,US,False,0.0206,True
+MER0000151,Electronics Store 151,5734,ELECTRONICS,Albuquerque,TX,US,False,0.0271,True
+MER0000152,Clothing Store 152,5691,CLOTHING,Austin,TX,US,False,0.0131,False
+MER0000153,Gas Station Store 153,5541,GAS_STATION,Houston,TX,US,False,0.0064,False
+MER0000154,Pharmacy Store 154,5912,PHARMACY,Austin,OK,US,False,0.0135,False
+MER0000155,Restaurant Store 155,5812,RESTAURANT,Houston,TX,US,False,0.0136,False
+MER0000156,Electronics Store 156,5734,ELECTRONICS,Dallas,NM,US,False,0.0308,True
+MER0000157,Pharmacy Store 157,5912,PHARMACY,Dallas,TX,US,False,0.007,False
+MER0000158,Online Retail Store 158,5999,ONLINE_RETAIL,Albuquerque,TX,US,True,0.028,False
+MER0000159,Jewelry Store 159,5944,JEWELRY,Austin,NM,US,False,0.027,True
+MER0000160,Jewelry Store 160,5944,JEWELRY,Dallas,TX,CA,False,0.0369,True
+MER0000161,Online Retail Store 161,5999,ONLINE_RETAIL,Albuquerque,OK,US,True,0.0169,False
+MER0000162,Jewelry Store 162,5944,JEWELRY,Dallas,OK,US,False,0.0369,True
+MER0000163,Electronics Store 163,5734,ELECTRONICS,Oklahoma City,TX,US,False,0.0241,True
+MER0000164,Travel Store 164,4722,TRAVEL,Oklahoma City,TX,CA,False,0.0232,False
+MER0000165,Clothing Store 165,5691,CLOTHING,Oklahoma City,NM,US,False,0.0192,False
+MER0000166,Restaurant Store 166,5812,RESTAURANT,Austin,TX,US,False,0.0022,False
+MER0000167,Electronics Store 167,5734,ELECTRONICS,Oklahoma City,NM,US,False,0.0269,True
+MER0000168,Electronics Store 168,5734,ELECTRONICS,Oklahoma City,TX,US,False,0.0347,True
+MER0000169,Restaurant Store 169,5812,RESTAURANT,Oklahoma City,OK,US,False,0.0073,False
+MER0000170,Gas Station Store 170,5541,GAS_STATION,Houston,NM,US,False,0.016,False
+MER0000171,Online Retail Store 171,5999,ONLINE_RETAIL,Oklahoma City,TX,US,True,0.0238,False
+MER0000172,Online Retail Store 172,5999,ONLINE_RETAIL,Oklahoma City,OK,US,True,0.0206,False
+MER0000173,Electronics Store 173,5734,ELECTRONICS,Oklahoma City,TX,US,False,0.0243,True
+MER0000174,Atm Cash Store 174,6011,ATM_CASH,Oklahoma City,TX,US,False,0.033,True
+MER0000175,Online Retail Store 175,5999,ONLINE_RETAIL,Albuquerque,NM,US,True,0.0264,False
+MER0000176,Pharmacy Store 176,5912,PHARMACY,Dallas,OK,US,False,0.0048,False
+MER0000177,Online Retail Store 177,5999,ONLINE_RETAIL,Albuquerque,TX,US,True,0.0227,False
+MER0000178,Pharmacy Store 178,5912,PHARMACY,Oklahoma City,OK,MX,False,0.0064,False
+MER0000179,Travel Store 179,4722,TRAVEL,Houston,NM,US,False,0.0187,False
+MER0000180,Pharmacy Store 180,5912,PHARMACY,Houston,OK,US,False,0.012,False
+MER0000181,Electronics Store 181,5734,ELECTRONICS,Austin,TX,MX,False,0.0347,True
+MER0000182,Travel Store 182,4722,TRAVEL,Oklahoma City,NM,US,False,0.0161,False
+MER0000183,Pharmacy Store 183,5912,PHARMACY,Houston,TX,US,False,0.0114,False
+MER0000184,Wire Transfer Store 184,4829,WIRE_TRANSFER,Albuquerque,OK,US,True,0.0515,True
+MER0000185,Clothing Store 185,5691,CLOTHING,Albuquerque,OK,US,False,0.0136,False
+MER0000186,Pharmacy Store 186,5912,PHARMACY,Dallas,OK,US,False,0.0133,False
+MER0000187,Restaurant Store 187,5812,RESTAURANT,Oklahoma City,TX,CA,False,0.003,False
+MER0000188,Electronics Store 188,5734,ELECTRONICS,Albuquerque,OK,US,False,0.0216,True
+MER0000189,Atm Cash Store 189,6011,ATM_CASH,Dallas,TX,US,False,0.0428,True
+MER0000190,Jewelry Store 190,5944,JEWELRY,Albuquerque,TX,US,False,0.0316,True
+MER0000191,Entertainment Store 191,7999,ENTERTAINMENT,Houston,OK,US,False,0.0197,False
+MER0000192,Restaurant Store 192,5812,RESTAURANT,Oklahoma City,NM,MX,False,0.0134,False
+MER0000193,Atm Cash Store 193,6011,ATM_CASH,Houston,TX,US,False,0.0309,True
+MER0000194,Restaurant Store 194,5812,RESTAURANT,Albuquerque,TX,US,False,0.0133,False
+MER0000195,Wire Transfer Store 195,4829,WIRE_TRANSFER,Austin,TX,MX,True,0.0467,True
+MER0000196,Grocery Store 196,5411,GROCERY,Albuquerque,NM,US,False,0.0057,False
+MER0000197,Jewelry Store 197,5944,JEWELRY,Austin,TX,US,False,0.0344,True
+MER0000198,Pharmacy Store 198,5912,PHARMACY,Dallas,TX,US,False,0.0129,False
+MER0000199,Online Retail Store 199,5999,ONLINE_RETAIL,Dallas,TX,US,True,0.0153,False
+MER0000200,Gas Station Store 200,5541,GAS_STATION,Oklahoma City,NM,US,False,0.0102,False
